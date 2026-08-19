@@ -1,0 +1,7 @@
+*.log
+*.tmp
+bin/
+build/
+.env
+node_modules/
+client/node_modules/
