@@ -3,3 +3,5 @@
 bin/
 build/
 .
+.env
+mern-demo/.env
