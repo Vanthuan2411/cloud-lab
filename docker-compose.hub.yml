@@ -1,0 +1,15 @@
+services:
+  backend:
+    container_name: mern-backend
+    image: vanthuan2411/mern-backend:1.0
+    ports:
+      - "5000:5000"
+    env_file:
+      - .env
+
+  frontend:
+    image: vanthuan2411/mern-frontend:2.0
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
