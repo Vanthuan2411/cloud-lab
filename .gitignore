@@ -6,3 +6,5 @@ build/
 .env
 mern-demo/.env
 .env.save
+
+.DS_Store
